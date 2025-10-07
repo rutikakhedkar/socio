@@ -1,3 +1,3 @@
 module.exports = {
-  mongoURI: "mongodb+srv://ahmed:ahmed12345@cluster0.cgzzj.mongodb.net/HTTP?retryWrites=true&w=majority" 
+  mongoURI: "mongodb+srv://rutikakhedkar:4UWPlJHoUreR5rsN@clusterrutika0.ywl8dvo.mongodb.net/socialm" 
 };

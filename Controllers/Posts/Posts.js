@@ -4,7 +4,7 @@ const formidable = require('formidable')
 
 
 const createPost = async (req,res)=>{
-    console.log(req.body);
+    console.log(req.body,"post body");
 
 
 const { Text, pic,user } = req.body;

@@ -9,7 +9,7 @@ const bcrypt = require("bcryptjs");
 // @desc Login user and return JWT token
 // @access Public
 const LoginControllers =  ((req, res)=>{
-    console.log(req.user)
+    console.log(req.user,"req.user")
   // Form validation
 const { errors, isValid } = validateLoginInput(req.body);
 // Check validation

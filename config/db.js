@@ -3,7 +3,7 @@ const dotenv = require("dotenv");
 dotenv.config();
 
 
-url="";
+url="mongodb+srv://rutikakhedkar:4UWPlJHoUreR5rsN@clusterrutika0.ywl8dvo.mongodb.net/socialm";
 
 
 mongoose.connect(url , (err)=>{
