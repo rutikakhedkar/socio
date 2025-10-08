@@ -183,7 +183,6 @@ useEffect(() => {
           width="40px"
           height="40px"
           className="rounded-circle"
-         
         />
         </div>
     </div>

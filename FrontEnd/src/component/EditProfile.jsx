@@ -40,7 +40,6 @@ const nav=useNavigate();
         console.log(data)
         setValues({...values,name:data.name , email:data.email , image:data.image , about:data.about,update:data.updated});
     })
-    
   },[])
 
 
