@@ -4,7 +4,7 @@
 
 /* -------------------------------------------------------------------navbar--------------------------------------------------------------- */
 
-*{
+/* *{
     margin: 0px;
     box-sizing: border-box;
     padding: 0px;
@@ -225,9 +225,8 @@ input{
     border : 1px solid #dee2e6;
 }
 .hover:hover{
-    /* border : 1px solid #0d6efd; */
     outline: #0d6efd solid;
-}
+} */
 
 
 
